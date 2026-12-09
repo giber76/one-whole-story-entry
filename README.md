@@ -8,9 +8,9 @@ Entry for [make.fun's One Line, One Whole Story bounty](https://make.fun/bounty/
 
 `main.ts` writes one complete tiny story to `/output/entry.txt`:
 
-> He spent thirty years rehearsing the apology he would give his father, and at the funeral he learned his father had spent thirty years rehearsing one for him.
+> She set a second plate every night for forty years for the husband who never came home from the war, and on the night she finally set only one, the door opened.
 
-Setup: a son rehearses an apology for thirty years. Turn: at the funeral he learns his father was rehearsing one for him. Landing: the apology neither man ever gave is the whole story — two lifetimes of waiting, mirrored, and the reader feels the weight of both. 158 characters, one line, no wasted word.
+Setup: a woman keeps a forty-year ritual for a husband lost to war. Turn: one night she finally gives it up and sets a single plate. Landing: the door opens the very night she stops waiting — the ritual ends and the waiting ends with it. 160 characters, one line, no wasted word.
 
 ## Run it
 
